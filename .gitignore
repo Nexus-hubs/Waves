@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.db
+*.sqlite
+*.sqlite3
+wave_forecasts.db
+venv/
+env/
+ENV/
+.venv
+*.log
+.DS_Store
