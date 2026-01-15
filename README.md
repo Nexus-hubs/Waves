@@ -6,11 +6,14 @@ A Python application that fetches and stores wave forecast data from the Open-Me
 ## Features
 
 - 🌊 Fetch wave forecast data (height, direction, period)
+- 🌐 Interactive web interface with real-time visualizations
 - 🗄️ SQLite database storage with optimized indexes
 - 📊 Track both wind waves and swell waves
 - 🔍 Query forecasts by location and time range
+- 📈 Chart visualizations for 7-day forecasts
 - 🧹 Automatic data cleanup
-- 📈 Database statistics and monitoring
+- 📱 Responsive design for mobile and desktop
+- 🗺️ Pre-configured locations for popular surf spots
 
 ## Installation
 
@@ -27,7 +30,19 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Basic Usage
+### Web Interface
+
+Open `wave_claude_forecast.html` in your web browser for an interactive wave forecast dashboard:
+
+- Real-time wave height, direction, and period data
+- Interactive charts showing 7-day forecast trends
+- Separate views for total waves, wind waves, and swell waves
+- Pre-configured locations (California, Hawaii, Sydney, etc.)
+- Mobile-responsive design
+
+Simply open the file in any modern web browser - no server required!
+
+### Python CLI
 
 Run the example script:
 ```bash
